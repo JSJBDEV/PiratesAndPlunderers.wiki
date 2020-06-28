@@ -8,6 +8,6 @@ once you have a ship you need to craft a __Ship Grappler__ (please check REI for
 ![natural ship spawn](https://i.ibb.co/Lnqrj0t/image.png)
 
 
-then you can use the ship grappler and aim at the bottom of the other ship. if you did this right you should be transported into a dimension with physical boats, the next part is not yet fully implemented, as you are suppose to fight the enemy pirates, steal there loot then escape by using your __Ship's Wheel_ at one end of your boat. If there are enemies still left, your chance of being able to escape decreases
+then you can use the ship grappler and aim at the bottom of the other ship. if you did this right you should be transported into a dimension with physical boats, the next part is not yet fully implemented, as you are suppose to fight the enemy pirates, steal there loot then escape by using your __Ship's Wheel__ at one end of your boat. If there are enemies still left, your chance of being able to escape decreases
 
 ![ship wheel](https://i.ibb.co/cQcn9bS/image.png)
