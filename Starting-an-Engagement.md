@@ -3,7 +3,7 @@ To start an engagement you first must be riding a sailing ship. these can be bou
 ![shipwright and table](https://i.ibb.co/RCZYhbD/image.png)
 
 
-once you have a ship you need to craft a __Ship Grappler__ (please check REI for any recipes mentioned) and then find a naturally spawned pirate ship, they are found in ocean biomes
+once you have a ship you need to craft a __recruitment book__ (please check REI for any recipes mentioned) and go into a village. use the book and there is a chance one of the villagers will join your crew, the information is displayed on the books tooltip and the villager disappears from the village. Once you have obtained as many villagers as you want, you can right click your ship with the recruitment book, this will empty it and spawn them as friendly pirates aboard your ship, after this you will need to craft a __Ship Grappler__ and then find a naturally spawned pirate ship, they are found in ocean biomes
 
 ![natural ship spawn](https://i.ibb.co/Lnqrj0t/image.png)
 
